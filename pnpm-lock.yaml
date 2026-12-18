@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@dword-design/chdir':
-        specifier: ^4.0.0
-        version: 4.0.0
+        specifier: ^5.0.0
+        version: 5.0.0
       '@types/fs-extra':
         specifier: ^11.0.4
         version: 11.0.4
@@ -225,9 +225,9 @@ packages:
     engines: {node: '>=22'}
     hasBin: true
 
-  '@dword-design/chdir@4.0.0':
-    resolution: {integrity: sha512-Lw0SDZbeMnsGwBwZNeazDh5RL9oVXsEVD9M3S2hOrgQTNq3LwCs7ndxO72exOGqC+OVQBt8OFQ08gsUOX7mdCQ==}
-    engines: {node: '>=20'}
+  '@dword-design/chdir@5.0.0':
+    resolution: {integrity: sha512-ytt3+AafN05qN1x7AxE9Q28zrgMlbxasR84psY4LC3cpGjrrF255fE1ZznGzxyQdPInlfWwgkXS8Nt94KIibbA==}
+    engines: {node: '>=22'}
 
   '@dword-design/ci@5.0.0':
     resolution: {integrity: sha512-iU2ZNChtdYL51LJp016VCBmWzgRQAwdUKuJfDewfOJMQ4e2oHlzRW8tP2FB5Nh3VcgVMpbDMG70ZKgo2i4/E+A==}
@@ -2920,6 +2920,7 @@ packages:
   marked-terminal@7.3.0:
     resolution: {integrity: sha512-t4rBvPsHc57uE/2nJOLmMbZCQ4tgAccAED3ngXQqW6g+TxA488JzJ+FK3lQkzBQOI1mRV/r/Kq+1ZlJ4D0owQw==}
     engines: {node: '>=16.0.0'}
+    deprecated: Contains a bug, please upgrade to 7.3.1
     peerDependencies:
       marked: '>=1 <16'
 
@@ -4799,7 +4800,7 @@ snapshots:
       - sass
       - supports-color
 
-  '@dword-design/chdir@4.0.0': {}
+  '@dword-design/chdir@5.0.0': {}
 
   '@dword-design/ci@5.0.0':
     dependencies:
